@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Chudamani Suna - Python Developer">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Protest+Revolution&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- <div id="popup" class="popup" role="alertdialog" aria-modal="true">
+        <div class="popup-content">
+            <span id="close-btn" class="close-btn" aria-label="Close popup">×</span>
+            <p class="warning-text">Warning! This site is under development. I'm working to make it better. Check back soon!</p>
+        </div>
+    </div> -->
+
+    <header class="sticky-top">
+        <nav class="navbar" role="navigation">
+            <div class="logo">CS</div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="https://tinyurl.com/ypwrsfey" class="nav-link super-profile">Superprofile</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="flip-container">
+                <div class="flipper">
+                    <div class="front">
+                        <img src="munnar.jpg" alt="Professional Portrait" loading="lazy">
+                    </div>
+                    <div class="back">
+                        <h5>My hobbies:</h5>
+                        <ul>
+                            <li>Enjoying music</li>
+                            <li>Creating engaging video edits</li>
+                            <li>Taking morning walks to spark new ideas</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-content">
+                <h6>Hello there!</h6>
+                <h1 class="hero-typewriter">I'm Chudamani Suna</h1>
+                <p class="hero-description">
+                    I aspire to become a Python developer and am continuously improving my Python skills.
+                    In addition to my studies, I enjoy contributing to open-source projects.
+                </p>
+                <a href="#about" class="cta-button">More about me</a>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2>About Me</h2>
+                <p class="about-text">
+                    I'm currently in my third year, pursuing a Computer Science and Engineering degree 
+                    at EATM College in Bhubaneswar. As a developer, I've collaborated with teams to 
+                    create functional applications and write clean, maintainable code, gaining valuable 
+                    experience in web development. I also enjoy contributing to open-source projects 
+                    and, in my free time, I relax and uplift my mood through music.
+                </p>
+            </div>
+        </section>
+
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <h2>My Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <i class="fas fa-code"></i>
+                        <h3>Web Development</h3>
+                        <p>HTML5, CSS3, JavaScript</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-python"></i>
+                        <h3>Python</h3>
+                        <p>Data Structures, Algorithms</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-palette"></i>
+                        <h3>UI/UX</h3>
+                        <p>User Experience Design</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <h2>My Projects</h2>
+                <div class="project-grid">
+                    <article class="project-card">
+                        <figure class="project-image">
+                            <img src="Screenshot 2024-09-08 161310.png" alt="Parallax Website" loading="lazy">
+                        </figure>
+                        <div class="project-content">
+                            <h3>Parallax Website</h3>
+                            <p>I developed a parallax website using HTML and CSS that creates an engaging 
+                               and interactive user experience. The design features layered backgrounds that 
+                               move at different speeds as users scroll...</p>
+                        </div>
+                    </article>
+                    <!-- Additional project cards -->
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2>Get in Touch</h2>
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="social-icons">
+                <a href="https://github.com/Chudamani01" class="social-link" aria-label="GitHub Profile">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/chudamani-suna/" class="social-link" aria-label="LinkedIn Profile">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="mailto:mn1286387@gmail.com" class="social-link" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+            <p class="copyright">© 2025 Made with ❤️ by Chudamani</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
